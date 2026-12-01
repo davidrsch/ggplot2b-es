@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - social-preview.jpg
 
 engine: knitr
 
@@ -14,7 +16,15 @@ book:
     Traducción al español de "ggplot2: Elegant Graphics for Data Analysis" (3ª ed.)
     de Hadley Wickham, Danielle Navarro y Thomas Lin Pedersen. Domina la gramática
     de gráficos para crear visualizaciones de datos elegantes en R.
-  open-graph: true
+  image: social-preview.jpg
+  image-alt: "Logotipo de ggplot2-bookes junto al título en español del libro y la indicación de tercera edición."
+  open-graph:
+    image: social-preview.jpg
+    image-alt: "Logotipo de ggplot2-bookes junto al título en español del libro y la indicación de tercera edición."
+  twitter-card:
+    card-style: summary_large_image
+    image: social-preview.jpg
+    image-alt: "Logotipo de ggplot2-bookes junto al título en español del libro y la indicación de tercera edición."
 
   page-footer:
     left: |
