@@ -17,12 +17,17 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
-      R_PROFILE_USER: /dev/null
     steps:
       - name: Check out repository
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
+
+      - name: Disable renv for this workflow
+        run: |
+          if [ -f .Rprofile ]; then
+            mv .Rprofile .Rprofile.ci-disabled
+          fi
 
       - name: Install OS packages
         run: |
