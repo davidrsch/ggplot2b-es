@@ -15,7 +15,7 @@ Esta traducción de "ggplot2: Gráficos elegantes para análisis de datos" es un
 Señalar que esta es una traducción textual del libro por lo que cuando los autores se refieren así mismo en primera persona, serán Hadley Wickham, Danielle Navarro, y Thomas Lin Pedersen no el traductor.
 
 La traducción fue realizada usando Google Translate y fueron corregidos algunos errores gramaticales y de coherencia.
-Si detecta algún error relacionado con el contenido de la traducción, siéntase libre de abrir un issue o un pull request en este [repositorio](https://github.com/davidrsch/ggplot2-bookes).
+Si detecta algún error relacionado con el contenido de la traducción, siéntase libre de abrir un issue o un pull request en este [repositorio](https://github.com/davidrsch/ggplot2b-es).
 
 # English
 
@@ -29,9 +29,9 @@ But it will help you understand the details of the underlying theory, giving you
 
 ## About the translation
 
-This translation of "ggplot2: Elegant Graphics for Data Analysis" is a personal project by [David Díaz Rodríguez](https://github.com/davidrsch) with the aim of daciltating the process of creating graphs, both for the translator himself and for all those Spanish-speaking people who wish to learn about this topic.
+This translation of "ggplot2: Elegant Graphics for Data Analysis" is a personal project by [David Díaz Rodríguez](https://github.com/davidrsch) with the aim of facilitating the process of creating graphs, both for the translator himself and for all those Spanish-speaking people who wish to learn about this topic.
 
 Note that this is a verbatim translation of the book so when the authors refer to themselves in the first person, it will be Hadley Wickham, Danielle Navarro, & Thomas Lin Pedersen not the translator.
 
 The translation was done using Google Translate and some grammar and coherence errors were corrected.
-If you spot any issue related to the translation content, feel free to open an issue or pull request on this [repository](https://github.com/davidrsch/r-pkgses).
+If you spot any issue related to the translation content, feel free to open an issue or pull request on this [repository](https://github.com/davidrsch/ggplot2b-es).
